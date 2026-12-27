@@ -3,11 +3,9 @@
 「風来のシレン外伝 女剣士アスカ見参！ for Windows」の持ち物やステータスを、別のウィンドウに表示する非公式のアプリです。
 配信ソフトで取り込んで使うことを想定しています。
 
-**公開プレビュー版（1.0.0 Beta）です。** 正式版の前のお試し用で、表示がおかしいことがあります。
-
 ## ダウンロード
 
-[Releases](https://github.com/apricot39/AsukaLiveTools/releases) から、`AsukaLiveTools_V1.0.0-Beta.zip` をダウンロードしてください。
+[Releases](https://github.com/apricot39/AsukaLiveTools/releases) から、`AsukaLiveTools_V1.0.0.zip` をダウンロードしてください。
 「Source code」と書かれたファイルには、アプリは入っていません。
 
 ## できること
@@ -29,6 +27,9 @@
 
 - Windows 10 または 11（動作を確認したのは Windows 11 Pro です）
 - アスカ見参！ for Windows 1.7.0.0（含まれていません。ほかのバージョンでは動きません）
+- AsukaPlus 0.9.1.0（含まれていません）<br>
+  このアプリはAsukaPlusの機能を使いませんが、今のWindowsでゲームを動かすために、事実上必要です。動作もAsukaPlusを入れた環境で確認しています。<br>
+  入手については、[AsukaBackgroundRunの「必要なもの」](../AsukaBackgroundRun/README.md#必要なもの)を見てください。
 
 別のウィンドウを使うとゲームが止まるのは、ゲームの仕様です。止めたくない場合は、[AsukaBackgroundRun](../AsukaBackgroundRun/README.md) を見てください。
 
@@ -65,13 +66,6 @@
 ## 注意
 
 - ゲームのメモリを読んで動きます。ゲームやセーブデータには書き込みません。ゲームの使用許諾契約書では、プログラムの解析や改変などが禁止されています。内容を確認し、使うかどうかはご自身で判断してください。
-
-## まだ確かめきれていないこと
-
-- 未識別の道具と、自分で名前を付けた道具の表示
-- 「次のLvまで」の値（特にレベル20以降）
-- 一部のダンジョンでのターン数
-- AsukaPlusを入れていない環境での動作
 
 ## 不具合の連絡
 
